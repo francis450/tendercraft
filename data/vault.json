@@ -1,0 +1,51 @@
+{
+  "companies": [
+    {
+      "id": "fisacom",
+      "name": "Fisacom Capital Ltd",
+      "regNo": "510925",
+      "kraPIN": "P051708164R",
+      "director": "Edward Gathondu  ",
+      "postalAddress": "",
+      "phone": "0772 881148",
+      "email": "fisacomcapital@gmail.com",
+      "authorizedSignatory": "Edward Gathondu  ",
+      "signatoryTitle": "Director",
+      "sectors": [],
+      "vision": "",
+      "mission": "",
+      "coreValues": [],
+      "servicesDescription": "",
+      "incorporationDate": "",
+      "docs": {
+        "KRA tax compliance": {
+          "status": "ok",
+          "expiry": "2026-06-2027",
+          "filename": "tcc.jpg"
+        },
+        "CR12": {
+          "status": "ok",
+          "expiry": null,
+          "filename": "cr12.jpg"
+        },
+        "AGPO certificate": {
+          "status": "ok",
+          "expiry": "2026-12-12",
+          "filename": "agpo.jpg"
+        },
+        "Business permit": {
+          "status": "ok",
+          "expiry": "2026-12-12",
+          "filename": "permit.jpg"
+        },
+        "Research body membership": {
+          "status": "ok",
+          "expiry": null,
+          "filename": "Picture6.jpg"
+        }
+      },
+      "staff": [],
+      "pastWork": []
+    }
+  ]
+}
